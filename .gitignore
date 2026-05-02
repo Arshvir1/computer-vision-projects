@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# Environment / secrets
+.env
+*.env
+
+# Cache / logs
+.cache/
+*.log
+
+# Build/dist
+build/
+dist/
+*.egg-info/
+
+# Large datasets / raw data
+data/
+datasets/
+
+# Model checkpoints / trained weights
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.onnx
+
+# Temporary files
+tmp/
+temp/
+
+# Course/private files - optional but recommended
+*assignment*.pdf
+*Assignment*.pdf
+*handout*.pdf
+*starter*
+*autograder*
